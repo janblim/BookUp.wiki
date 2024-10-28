@@ -11,6 +11,12 @@ Users should be able to create a Book.
 Users should be able to update their Book(s).
 Users should be able to delete their Book(s).
 
+Ups (CRUD)
+Users should be able to view sum of all votes (up OR down) for all posts.
+Users should be able to add their vote to a post
+Users should be able to update their vote (change from up to down or vice versa)
+Users should be able to delete their vote.
+
 Posts (CRUD)
 Users should be able to view all Posts in a Book.
 Users should be able to add a Post to a Book.
