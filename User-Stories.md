@@ -4,10 +4,13 @@ Any user must be able to view all books
 Any user must be able to view details of a book
 Authenticated user can add a book
 - Create New Book button should disappear for unauthenticated users
+
 Authenticated user can delete a book
 - Delete Book button should disappear for unauthenticated users
+
 Authenticated user can add a book to favorites
 Authenticated user can delete a book from favorites
+
 Authenticated user can view all favorited books
 - Favorites button should disappear for unauthenticated users
 
